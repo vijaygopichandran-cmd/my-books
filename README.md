@@ -1,2 +1,2 @@
 # my-books
-this repository contains both my books
+this repository contains all my books
