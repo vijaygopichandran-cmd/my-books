@@ -12,6 +12,8 @@
       --muted: #6b635f;
       --accent: #2e5c54;
       --accent-hover: #1f3f39;
+      --buy-bg: #b85d3b;
+      --buy-hover: #96492d;
       --border: #e6dfd5;
     }
     body {
@@ -91,6 +93,13 @@
     .btn-secondary:hover {
       background-color: rgba(46, 92, 84, 0.08);
     }
+    .btn-buy {
+      background-color: var(--buy-bg);
+      color: #ffffff;
+    }
+    .btn-buy:hover {
+      background-color: var(--buy-hover);
+    }
     footer {
       text-align: center;
       color: var(--muted);
@@ -104,7 +113,7 @@
   <div class="container">
     <header>
       <h1>Vijayaprasad Gopichandran's Books</h1>
-      <p>Free open-access digital editions.</p>
+      <p>Free open-access digital editions &amp; print/store links.</p>
     </header>
 
     <!-- Book 1 -->
@@ -115,10 +124,9 @@
         A collection exploring personal encounters, vulnerability, and human narratives in primary healthcare and clinical practice.
       </p>
       <div class="btn-group">
-        <!-- Target="_blank" opens in the browser's PDF viewer -->
-        <a class="btn btn-primary" href="Book 1.pdf" target="_blank">Read Online</a>
-        <!-- The download attribute prompts a file save -->
+        <a class="btn btn-primary" href="Book 1.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Book 1.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="YOUR_MARKETPLACE_LINK_1" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
 
@@ -130,12 +138,13 @@
         Short stories illuminating the intersections of illness, empathy, community medicine, and patient care.
       </p>
       <div class="btn-group">
-        <a class="btn btn-primary" href="Book 2.pdf" target="_blank">Read Online</a>
+        <a class="btn btn-primary" href="Book 2.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Book 2.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="YOUR_MARKETPLACE_LINK_2" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
-    
-<!-- Book 3 -->
+
+    <!-- Book 3 -->
     <div class="book-card">
       <h2 class="book-title">Steel Beneath the Silk</h2>
       <div class="book-meta">Stories of women from the general clinic</div>
@@ -143,8 +152,9 @@
         Short stories illuminating the intersections of gender, social status, culture and patient care.
       </p>
       <div class="btn-group">
-        <a class="btn btn-primary" href="Women.pdf" target="_blank">Read Online</a>
+        <a class="btn btn-primary" href="Women.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Women.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="https://store.pothi.com/book/vijayaprasad-gopichandran-steel-beneath-silk/" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
 
@@ -156,12 +166,13 @@
         இந்த புத்தகத்தில் இடம்பெற்றுள்ள 22 சிறுகதைகளும், நோயின் வேதனையையும் தாண்டி மனித மனம் வெளிப்படுத்தும் அசாத்தியமான துணிவு, கனிவான அன்பு, நன்றியுணர்வு மற்றும் தவிர்க்க முடியாத இயலாமைகளை மிக நெகிழ்ச்சியாகப் பதிவு செய்கின்றன.
       </p>
       <div class="btn-group">
-        <a class="btn btn-primary" href="Tamil_1.pdf" target="_blank">Read Online</a>
+        <a class="btn btn-primary" href="Tamil_1.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Tamil_1.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="https://store.pothi.com/book/vijayaprasad-gopichandran-ஆறறதலன-கதகள-உடல-நலம-நய-சகசசகக-இடய-எழதபபடத-நகழவகளன-தகபப/" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
 
-  <!-- Book 5 -->
+    <!-- Book 5 -->
     <div class="book-card">
       <h2 class="book-title">மருந்தினின் தோன்றும் மாந்தர்கள்</h2>
       <div class="book-meta">மருத்துவம் தேடி வரும் மனிதர்களின் கதைகள்</div>
@@ -169,29 +180,30 @@
         இந்த புத்தகத்தில் இடம்பெற்றுள்ள 22 சிறுகதைகளும், நோயின் வேதனையையும் தாண்டி மனித மனம் வெளிப்படுத்தும் அசாத்தியமான துணிவு, கனிவான அன்பு, நன்றியுணர்வு மற்றும் தவிர்க்க முடியாத இயலாமைகளை மிக நெகிழ்ச்சியாகப் பதிவு செய்கின்றன.
       </p>
       <div class="btn-group">
-        <a class="btn btn-primary" href="Tamil_2.pdf" target="_blank">Read Online</a>
+        <a class="btn btn-primary" href="Tamil_2.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Tamil_2.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="https://store.pothi.com/book/vijayaprasad-gopichandran-மரநதனன-தனறம-மநதரகள/" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
-    <footer>
-      <p>&copy; All rights reserved. Freely available for personal and educational reading.</p>
-    </footer>
-  </div>
 
-  <!-- Book 6 -->
+    <!-- Book 6 -->
     <div class="book-card">
       <h2 class="book-title">Tethered in Trust</h2>
       <div class="book-meta">Speaking, listening and understanding in the clinic</div>
       <p class="book-desc">
         Drawing from real clinical encounters, these ten deeply moving stories reveal how words carry unspoken fears, how silences hide quiet shame, and how medical advice is always filtered through another person’s lifetime of beliefs, language, and lived reality.
+      </p>
       <div class="btn-group">
-        <a class="btn btn-primary" href="Communication Stories.pdf" target="_blank">Read Online</a>
+        <a class="btn btn-primary" href="Communication Stories.pdf" target="_blank" rel="noopener noreferrer">Read Online</a>
         <a class="btn btn-secondary" href="Communication Stories.pdf" download>Download PDF</a>
+        <a class="btn btn-buy" href="YOUR_MARKETPLACE_LINK_6" target="_blank" rel="noopener noreferrer">Buy Book</a>
       </div>
     </div>
+
     <footer>
       <p>&copy; All rights reserved. Freely available for personal and educational reading.</p>
     </footer>
   </div>
+
 </body>
 </html>
